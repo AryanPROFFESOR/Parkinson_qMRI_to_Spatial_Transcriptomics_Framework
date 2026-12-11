@@ -74,36 +74,36 @@ flowchart LR
 | HPLC GlcCer | Interaction Δlog₂ = −1.36 [−2.85, 0.06], exact permutation P = 0.159; every laminar mixture log₂FC ≤ −0.87 | A formal group × layer interaction is not reached at n = 4–5; isomer conflation or cohort/Braak differences remain candidate explanations for the bulk HexCer direction |
 | GO scorer | Max \|Δ\| = 1.3×10⁻¹⁵ vs the original loop; ≈ 508× faster; seeded | Removes run-to-run Monte-Carlo variability and allows expression-matched nulls |
 
-Full summary: [`results/summary.md`](results/summary.md) · tables: [`results/tables/`](results/tables/)
+Full tables: [`results/tables/`](results/tables/) · scorecard: [`results/findings_scorecard.md`](results/findings_scorecard.md)
 
 ---
 
 ## Figures
 
 ### Figure 1 — Design-matrix diagnostics (12 × 5 control qMRI)
-![Collinearity diagnostics](docs/figures/fig1_collinearity.png)
+![Collinearity diagnostics](docs/figures/B_collinearity.png)
 
 ### Figure 2 — Out-of-sample Q² across models and blocked CV schemes
-![Model zoo Q2](docs/figures/fig2_model_zoo_Q2.png)
+![Model zoo Q2](docs/figures/C_model_zoo_Q2.png)
 
 ### Figure 3 — Passing pairs under eigenmode spatial surrogates
 Red line = observed 33 pairs.
 
-![Spatial null selection counts](docs/figures/fig3_spatial_null_selection.png)
+![Spatial null selection counts](docs/figures/D_selection_null.png)
 
 ### Figure 4 — In-sample selection optimism
-![Selection optimism](docs/figures/fig4_selection_optimism.png)
+![Selection optimism](docs/figures/E_selection_leakage.png)
 
 ### Figure 5 — Pathway-family ensemble (1,270 GO pathways)
 Red lines = the 14 pathways of interest.
 
-![Pathway family ensemble](docs/figures/fig5_pathway_family_ensemble.png)
+![Pathway family ensemble](docs/figures/H_family_ensemble.png)
 
 ### Figure 6 — Subject-level uncertainty in projected PD − control differences
-![Projection uncertainty](docs/figures/fig6_projection_uncertainty.png)
+![Projection uncertainty](docs/figures/F_projection_forest.png)
 
 ### Figure 7 — Laminar-to-bulk GlcCer mixture
-![GlcCer bulk mixture](docs/figures/fig7_glccer_bulk_mixture.png)
+![GlcCer bulk mixture](docs/figures/G_bulk_mixture.png)
 
 ---
 
@@ -128,12 +128,19 @@ MRIxST2/
 ├── README.md
 ├── LICENSE
 ├── CITATION.cff
-├── docs/figures/           # figures 1–7
+├── docs/
+│   └── figures/            # figures used in this README
 ├── results/
-│   ├── summary.md
-│   ├── run_metadata.json
+│   ├── findings_scorecard.md
+│   ├── run_metadata.json   # seed, config, versions, input hashes
 │   └── tables/             # CSV result tables
 └── src/                    # algorithm listings (implementation on request)
+    ├── README.md
+    ├── data_layer.py        ├── static_audit.py       ├── ztests.py
+    ├── diagnostics.py       ├── regression_engines.py ├── cross_validation.py
+    ├── spatial_nulls.py     ├── selection_leakage.py  ├── specificity.py
+    ├── subject_uncertainty.py ├── group_qmri.py       ├── glccer.py
+    └── go_scorer.py
 ```
 
 ---

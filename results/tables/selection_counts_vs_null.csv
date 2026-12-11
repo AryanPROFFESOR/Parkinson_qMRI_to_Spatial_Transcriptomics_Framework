@@ -1,0 +1,5 @@
+null,pairs_passing,unique_pathways,p_vs_null,pairs_r2_only
+observed (published rule),33.0,15.0,,
+plain permutation of ROI labels,0.03666666666666667,,0.0033222591362126247,
+eigenmode sign-flip surrogates (gradient orientation random),25.48046875,11.68359375,0.0458984375,25.48046875
+"eigenmode surrogates, depth gradient frozen",25.48046875,11.68359375,0.0458984375,25.48046875

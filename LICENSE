@@ -1,0 +1,16 @@
+MIT License
+
+Copyright (c) 2026 Aryan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this
+documentation, algorithm specifications and derived result tables (the "Materials"), to deal in
+the Materials without restriction, including without limitation the rights to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the Materials, subject to the
+following conditions: the above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Materials.
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+NOTE: The input datasets and the original analysis code of Grant-Peters et al. (mgrantpeters/MRIxST)
+and Hällqvist et al. (Nat Commun 2025) belong to their respective authors and are NOT covered by
+this license. Source code of this project's pipeline is withheld and available on request.

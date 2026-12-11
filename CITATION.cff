@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it together with the original MRIxST study (see README, Citation section)."
+title: "MRIxST 2.0: Statistical Evaluation and Methodological Extensions of the 7T qMRI-to-Spatial-Transcriptomics Framework"
+type: software
+authors:
+  - family-names: "Aryan"
+    given-names: "Aryan"
+date-released: 2026-12-11
+version: "2.0"
+license: MIT
+repository-code: "https://github.com/<your-username>/MRIxST2"
+references:
+  - type: article
+    title: "A molecular map of the living human brain from quantitative MRI"
+    authors:
+      - name: "Grant-Peters, Thomas, et al."
+    year: 2026
+    notes: "Research Square / bioRxiv preprint. Code and data: https://github.com/mgrantpeters/MRIxST"
+  - type: article
+    title: "Parkinson's disease brain lipidomics (Hällqvist et al.), Nature Communications"
+    authors:
+      - name: "Hällqvist et al."
+    journal: "Nature Communications"
+    year: 2025
+    notes: "Article identifier s41467-025-65489-2"
